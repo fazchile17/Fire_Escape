@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LiveDecision / FireEscape — ensayo de laboratorio</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/vendor/cesium/Widgets/widgets.css">
+</head>
+<body>
+  <header>
+    <p class="eyebrow">LiveDecision / FireEscape · versión de presentación 0.3.0 · laboratorio</p>
+    <h1>Ensayo de rutas de laboratorio</h1>
+    <p class="banner" role="alert">
+      No es una recomendación de evacuación. Los territorios de esta versión son sintéticos o fixtures simulados.
+      No usan registros de CONAF ni refugios oficiales.
+    </p>
+  <p><a href="/historico.html" style="color:inherit">Abrir catálogo histórico del Maule</a></p></header>
+  <main>
+    <section class="vistas" aria-label="Vistas del territorio">
+      <article class="panel">
+        <div class="panel-head">
+          <h2>Capas del ensayo</h2>
+          <p id="fuente">Cargando fuente…</p>
+        </div>
+        <div class="controles" id="capas">
+          <label><input type="checkbox" data-capa="susceptibilidad" checked> Susceptibilidad</label>
+          <label><input type="checkbox" data-capa="caminos" checked> Caminos</label>
+          <label><input type="checkbox" data-capa="ruta" checked> Ruta por riesgo</label>
+          <label><input type="checkbox" data-capa="longitud" checked> Ruta por longitud</label>
+          <label><input type="checkbox" data-capa="destinos" checked> Destinos</label>
+        </div>
+        <div class="leyenda" aria-label="Leyenda">
+          <span><i class="swatch bajo"></i> Susceptibilidad baja</span>
+          <span><i class="swatch alto"></i> Susceptibilidad alta</span>
+          <span><i class="swatch ruta"></i> Ruta por riesgo</span>
+          <span><i class="swatch longitud"></i> Ruta por longitud</span>
+          <span><i class="swatch destino"></i> Destino de ensayo</span>
+        </div>
+        <canvas id="plano" width="760" height="520" aria-label="Plano del ensayo"></canvas>
+        <p id="planoEstado" class="muted"></p>
+      </article>
+      <article class="panel">
+        <div class="panel-head">
+          <h2>Vista 3D con CesiumJS</h2>
+          <p id="cesiumEstado">Recursos Cesium locales. Si WebGL no está disponible, continúa con el plano 2D.</p>
+        </div>
+        <div id="cesiumContainer"></div>
+      </article>
+    </section>
+    <aside class="ficha" aria-label="Escenario y resultado">
+      <h2>Ensayo</h2>
+      <label>Territorio <select id="territorio"></select></label>
+      <label>Origen <select id="origen"></select></label>
+      <label>Escenario <select id="escenario"></select></label>
+      <p id="descripcion"></p>
+      <p id="estado" class="muted">Cargando…</p>
+      <dl id="resumen"></dl>
+      <h2>Comparación</h2>
+      <dl id="comparacion"></dl>
+      <div class="botones">
+        <button type="button" id="exportarJson">Exportar JSON</button>
+        <button type="button" id="exportarGeojson">Exportar GeoJSON</button>
+      </div>
+      <h2>Destinos de prueba</h2>
+      <ul id="zonas"></ul>
+      <h2>Informe y limitaciones</h2>
+      <ul id="limites"></ul>
+    </aside>
+  </main>
+  <script>window.CESIUM_BASE_URL = '/vendor/cesium/';</script>
+  <script async src="/vendor/cesium/Cesium.js" onload="window.dispatchEvent(new Event('cesium-ready'))" onerror="window.__cesiumFallo = true"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

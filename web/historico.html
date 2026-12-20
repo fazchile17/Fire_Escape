@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FireEscape | Catálogo histórico del Maule</title><link rel="stylesheet" href="/styles.css">
+<style>main{display:block;max-width:1000px;margin:0 auto;padding:1.5rem}.panel{padding:1rem}canvas{width:100%;height:auto;background:#101e2c;border-radius:.5rem}label{display:inline-block;margin:.5rem 1rem .5rem 0}a{color:inherit;text-decoration:underline}</style>
+</head><body><header><p class="eyebrow">LiveDecision / FireEscape · Banco TRL 4</p>
+<h1>Incendios históricos del Maule</h1><p class="banner">Solo para laboratorio. Los puntos históricos no son perímetros, riesgo actual ni recomendaciones de evacuación.</p>
+<a href="/">Volver al ensayo de rutas simuladas</a></header>
+<main><section class="panel"><h2>Localización de los registros</h2>
+<p id="fuente-h">Cargando Incendios_UTM.xlsx…</p>
+<label>Año <select id="anio"><option value="">Todos</option></select></label>
+<label>Comuna <select id="comuna"><option value="">Todas</option></select></label>
+<a href="/Incendios_Maule.geojson" download>Descargar GeoJSON completo</a>
+<p id="total-h" aria-live="polite"></p>
+<canvas id="mapa-h" width="1000" height="580" aria-label="Diagrama espacial de puntos, longitud en el eje horizontal y latitud en el vertical"></canvas>
+<p>Diagrama en grados WGS84. Sin mapa base ni límites administrativos. Varios registros pueden compartir ubicación. No se calculan rutas sobre esta capa.</p>
+</section></main><script src="/historico.js"></script></body></html>

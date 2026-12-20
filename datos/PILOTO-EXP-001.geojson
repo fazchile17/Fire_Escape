@@ -1,0 +1,284 @@
+{
+  "type": "FeatureCollection",
+  "fireescape": {
+    "territorio": "PILOTO-EXP-001",
+    "nombre": "Recorte experimental simulado",
+    "crs_entrada": "EPSG:4326",
+    "crs_metrico": "EPSG:32719",
+    "modo": "experimental_georreferenciado",
+    "clase": "simulada",
+    "licencia": "fixture de laboratorio; no proviene de un organismo ni de una URL oficial",
+    "observado_en": "2026-10-21T12:00:00+00:00",
+    "ancla_wgs84": [
+      -70.65,
+      -33.45
+    ],
+    "contrato": [
+      "red vial simulada",
+      "area de celdas",
+      "destinos candidatos",
+      "atributos ambientales simulados en cada celda"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "tipo": "celda",
+        "id": "P-0-0",
+        "fila": 0,
+        "columna": 0,
+        "elevacion_m": 540.0,
+        "ndvi": 0.22,
+        "fwi": 4.0,
+        "humedad": 0.82,
+        "viento_ms": 4.0,
+        "viento_desde": 270.0,
+        "pendiente_grados": 3.0,
+        "clase": "simulada"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -70.65000000004581,
+              -33.44999999974708
+            ],
+            [
+              -70.64913957581645,
+              -33.45001144929542
+            ],
+            [
+              -70.64912592126541,
+              -33.44929017111508
+            ],
+            [
+              -70.6499863383785,
+              -33.44927872187835
+            ],
+            [
+              -70.65000000004581,
+              -33.44999999974708
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "tipo": "celda",
+        "id": "P-0-1",
+        "fila": 0,
+        "columna": 1,
+        "elevacion_m": 541.0,
+        "ndvi": 0.22,
+        "fwi": 4.0,
+        "humedad": 0.82,
+        "viento_ms": 4.0,
+        "viento_desde": 270.0,
+        "pendiente_grados": 3.0,
+        "clase": "simulada"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -70.64913957581645,
+              -33.45001144929542
+            ],
+            [
+              -70.64827915110085,
+              -33.450022892876696
+            ],
+            [
+              -70.64826550366608,
+              -33.44930161438489
+            ],
+            [
+              -70.64912592126541,
+              -33.44929017111508
+            ],
+            [
+              -70.64913957581645,
+              -33.45001144929542
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "tipo": "celda",
+        "id": "P-1-0",
+        "fila": 1,
+        "columna": 0,
+        "elevacion_m": 541.0,
+        "ndvi": 0.22,
+        "fwi": 4.0,
+        "humedad": 0.82,
+        "viento_ms": 4.0,
+        "viento_desde": 270.0,
+        "pendiente_grados": 3.0,
+        "clase": "simulada"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -70.6499863383785,
+              -33.44927872187835
+            ],
+            [
+              -70.64912592126541,
+              -33.44929017111508
+            ],
+            [
+              -70.64911226720061,
+              -33.44856889284578
+            ],
+            [
+              -70.64997267719767,
+              -33.448557443920656
+            ],
+            [
+              -70.6499863383785,
+              -33.44927872187835
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "tipo": "celda",
+        "id": "P-1-1",
+        "fila": 1,
+        "columna": 1,
+        "elevacion_m": 542.0,
+        "ndvi": 0.22,
+        "fwi": 4.0,
+        "humedad": 0.82,
+        "viento_ms": 4.0,
+        "viento_desde": 270.0,
+        "pendiente_grados": 3.0,
+        "clase": "simulada"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -70.64912592126541,
+              -33.44929017111508
+            ],
+            [
+              -70.64826550366608,
+              -33.44930161438489
+            ],
+            [
+              -70.64825185671731,
+              -33.448580335804145
+            ],
+            [
+              -70.64911226720061,
+              -33.44856889284578
+            ],
+            [
+              -70.64912592126541,
+              -33.44929017111508
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "tipo": "camino",
+        "id": "via-oeste",
+        "corredor": "oeste",
+        "un_sentido": false,
+        "clase": "simulada"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -70.64989073941992,
+            -33.449911271533345
+          ],
+          [
+            -70.64986683348445,
+            -33.44864903511704
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "tipo": "origen",
+        "id": "O-01",
+        "nombre": "Origen de ensayo",
+        "clase": "simulada"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.64989073941992,
+          -33.449911271533345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "tipo": "destino",
+        "id": "D-01",
+        "nombre": "Candidato de ensayo con salud",
+        "agua": 1.0,
+        "resguardo": 1.0,
+        "salud": 1.0,
+        "capacidad_personas": 80.0,
+        "capacidad_disponible": 40.0,
+        "acceso": 1.0,
+        "clase": "simulada"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.64986683348445,
+          -33.44864903511704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "tipo": "destino",
+        "id": "D-02",
+        "nombre": "Punto de agua de ensayo",
+        "agua": 1.0,
+        "resguardo": 0.0,
+        "salud": 0.0,
+        "capacidad_personas": 0.0,
+        "capacidad_disponible": 0.0,
+        "acceso": 0.6,
+        "clase": "simulada"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.64923518033463,
+          -33.44937890005933
+        ]
+      }
+    }
+  ]
+}

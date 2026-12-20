@@ -1,0 +1,113 @@
+:root {
+  color-scheme: dark;
+  --bg: #101612;
+  --panel: #1a2420;
+  --line: #31443a;
+  --text: #e8f2ea;
+  --muted: #a9bbae;
+  --warn: #f0b429;
+  --warn-bg: #3a2c10;
+  --route: #8ecae6;
+  --ok: #8fceae;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.45 "Segoe UI", sans-serif;
+}
+
+header, main { padding: 20px 24px; }
+
+h1, h2, p { margin: 0; }
+
+h1 { font-size: 1.7rem; font-weight: 650; margin-top: 6px; }
+
+h2 { font-size: 1rem; }
+
+.eyebrow { color: var(--muted); font-size: 0.85rem; }
+
+.banner {
+  margin-top: 14px;
+  padding: 12px 14px;
+  background: var(--warn-bg);
+  color: #ffe7ad;
+  border: 1px solid var(--warn);
+  border-radius: 8px;
+  font-weight: 650;
+}
+
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 16px;
+  align-items: start;
+}
+
+.vistas { display: grid; gap: 16px; }
+
+.panel, .ficha {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.panel-head { margin-bottom: 8px; }
+
+.panel-head p, #descripcion, .muted { color: var(--muted); font-size: 0.92rem; }
+
+canvas, #cesiumContainer {
+  width: 100%;
+  height: 520px;
+  background: #0c1210;
+  border-radius: 8px;
+  display: block;
+}
+
+.botones { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+
+button {
+  background: #24352d;
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+button[aria-pressed="true"] {
+  background: #f0b429;
+  color: #1d1604;
+  border-color: #f0b429;
+}
+
+dl { display: grid; grid-template-columns: 9.5rem 1fr; gap: 4px 8px; margin: 12px 0; }
+dt { color: var(--muted); }
+dd { margin: 0; }
+
+ul { padding-left: 1.1rem; }
+li { margin: 6px 0; }
+.no { color: #f0a8a0; }
+.si { color: var(--ok); }
+
+.cesium-widget-credits { font-size: 10px; }
+
+.controles, .leyenda { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: 8px 0; color: var(--muted); font-size: 0.9rem; }
+.controles label, .leyenda span { display: inline-flex; align-items: center; gap: 6px; }
+.swatch { width: 12px; height: 12px; border-radius: 2px; display: inline-block; }
+.swatch.bajo { background: #4e8a5c; }
+.swatch.alto { background: #ba4a3a; }
+.swatch.ruta { background: #8ecae6; }
+.swatch.longitud { background: #f0b429; }
+.swatch.destino { background: #8fceae; }
+label { display: grid; gap: 4px; margin: 8px 0; color: var(--muted); }
+select { background: #101612; color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 6px; }
+
+@media (max-width: 980px) {
+  main { grid-template-columns: 1fr; }
+  canvas, #cesiumContainer { height: 420px; }
+}
